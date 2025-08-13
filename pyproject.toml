@@ -1,0 +1,20 @@
+[project]
+name = "test-langgraph-streamlit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [   
+    "openrouter",
+    "langchain-core>=0.3.15",
+    "langchain-community>=0.3.5",
+    "langchain>=0.3.7",
+    "langchain-openai>=0.2.5",
+    "langsmith",
+    "chromadb",    
+    "numpy>=1.26.4",
+    "streamlit==1.29.0",  
+    "langgraph>=0.1.0",
+    "sentence-transformers>=5.0.0",
+    "huggingface_hub>=0.16.4",    
+]
